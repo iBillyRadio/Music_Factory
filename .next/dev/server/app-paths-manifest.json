@@ -1,0 +1,7 @@
+{
+  "/api/music/generate/route": "app/api/music/generate/route.js",
+  "/api/story/generate/route": "app/api/story/generate/route.js",
+  "/music/page": "app/music/page.js",
+  "/page": "app/page.js",
+  "/story/page": "app/story/page.js"
+}

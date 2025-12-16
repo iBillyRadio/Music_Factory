@@ -1,0 +1,32 @@
+{
+  "name": "music_factory",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iBillyRadio/Music_Factory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/iBillyRadio/Music_Factory/issues"
+  },
+  "homepage": "https://github.com/iBillyRadio/Music_Factory#readme",
+  "dependencies": {
+    "framer-motion": "^12.23.26",
+    "lucide-react": "^0.561.0",
+    "next": "^16.0.10",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "replicate": "^1.4.0"
+  }
+}
